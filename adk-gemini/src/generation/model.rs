@@ -106,6 +106,7 @@ impl<'de> Deserialize<'de> for FinishReason {
 #[serde(rename_all = "camelCase")]
 pub struct CitationMetadata {
     /// The citation sources
+    #[serde(default)] 
     pub citation_sources: Vec<CitationSource>,
 }
 
